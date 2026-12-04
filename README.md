@@ -1,7 +1,5 @@
  Weather App (API Integration)
 
-Synent Technologies Python Internship, task 6.
-
 A command line app that fatches real time weather for any city using the OpenWeather API.
 
 **Features**
